@@ -1,0 +1,20 @@
+Прізвище: Бондарєва, Лаврик
+
+Назва програми: Аналіз продажів
+
+Опис:
+Програма створює набір даних про продажі трьох товарів,
+обчислює загальну суму продажів та визначає товар
+із найбільшою кількістю продажів.
+
+Код R:
+
+products <- c("Product A", "Product B", "Product C")
+sales <- c(150, 230, 180)
+
+total_sales <- sum(sales)
+
+best_product <- products[which.max(sales)]
+
+print(total_sales)
+print(best_product)
